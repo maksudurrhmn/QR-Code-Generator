@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Generate and download QR codes from text or URLs with customizable sizes."
+    />
+
+    <meta name="theme-color" content="#ffffff" />
+
+    <title>QR Code Generator</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="box">
+      <div class="qr-header">
+        <h1>Generate QR Code</h1>
+
+        <label for="qr-text">Enter text or URL</label>
+
+        <input
+          id="qr-text"
+          type="text"
+          placeholder="Type your text or enter URL"
+          autocomplete="off"
+          required
+        />
+
+        <div class="size-control">
+          <label for="sizes">Select size:</label>
+
+          <select id="sizes">
+            <option value="100">100 × 100</option>
+            <option value="200">200 × 200</option>
+            <option value="300" selected>300 × 300</option>
+            <option value="400">400 × 400</option>
+            <option value="500">500 × 500</option>
+            <option value="600">600 × 600</option>
+            <option value="700">700 × 700</option>
+            <option value="800">800 × 800</option>
+            <option value="900">900 × 900</option>
+            <option value="1000">1000 × 1000</option>
+          </select>
+        </div>
+      </div>
+
+      <div
+        class="qr-body"
+        id="qr-result"
+        role="img"
+        aria-label="Generated QR code will appear here"
+      ></div>
+
+      <div class="qr-footer">
+        <button id="generate-btn" type="button">Generate</button>
+
+        <button id="download-btn" type="button" disabled>Download PNG</button>
+      </div>
+
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+    </main>
+
+    <footer class="rights-reserved">
+      <p>&copy; <span id="year">2026</span> Maksudur Rahman. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
